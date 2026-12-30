@@ -22,8 +22,8 @@ import uploader
 from uploader import UploaderError
 from .. import log_utils
 
-API_KEY = '66554d00fa20ba30f4f8a5da7c5bfb2f'
-BASE_URL = 'http://pastebin.com'
+API_KEY = ''  # Pastebin API key removed 2026-12-29; supply your own, never commit it
+BASE_URL = 'https://pastebin.com'
 EXPIRATION = '1W'
 
 class PastebinUploader(uploader.Uploader):
